@@ -8,7 +8,7 @@ Original file is located at
 """
 
 student_name = input("Enter student name: ")
-
+student_course = input("Enter student course:"
 
 try:
     total_classes = int(input("Enter total classes held: "))
@@ -28,6 +28,7 @@ try:
 
         print("\n--- Attendance Report ---")
         print("Student Name:", student_name)
+        print("Student Course:", student_course)
         print("Attendance Percentage:", round(attendance_percentage, 2), "%")
 
 
